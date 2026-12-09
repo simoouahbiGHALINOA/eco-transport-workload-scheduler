@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A Rust scheduler for transport routes, fleet capacity, and trip dependencies.">
+  <title>ECO Transport Workload Scheduler</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+    body { max-width: 860px; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6; }
+    h1 { line-height: 1.15; } code { padding: .15rem .35rem; background: color-mix(in srgb, CanvasText 10%, Canvas); border-radius: .25rem; }
+    a { color: LinkText; } .card { padding: 1rem 1.25rem; border: 1px solid GrayText; border-radius: .6rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>ECO Transport Workload Scheduler</h1>
+    <p>Plan passenger trips with explicit route durations, fleet/resource capacity, priorities, and prerequisite trips.</p>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul>
+        <li>Checks that routes reference available resources and workloads reference valid routes.</li>
+        <li>Enforces per-resource concurrency across trip intervals.</li>
+        <li>Schedules dependency-ready work in deterministic priority order.</li>
+        <li>Reports typed deferral reasons instead of losing work.</li>
+      </ul>
+    </section>
+    <h2>Run locally</h2>
+    <p><code>cargo run</code> runs a small example. Use <code>cargo test --all-targets</code> to validate the planner.</p>
+    <p><a href="architecture.md">Architecture</a> · <a href="https://github.com/simoouahbighalinoa/eco-transport-workload-scheduler">Source repository</a></p>
+  </main>
+</body>
+</html>
