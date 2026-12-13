@@ -55,13 +55,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🚚 📦 📅 ⏱️ 🧰 🥗 🦦 Transport Workload Scheduler
+## 🚚 Transport Workload Scheduler
 
-**About:** Deterministic Rust scheduler for transport routes, vehicle resources, trip dependencies, and fleet capacity.
+**About 📦:** Deterministic Rust scheduler for transport routes, vehicle resources, 📅 trip dependencies, and fleet capacity. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-transport-workload-scheduler/](https://simoouahbighalinoa.github.io/eco-transport-workload-scheduler/)
+⏱️ **Website:** [https://simoouahbighalinoa.github.io/eco-transport-workload-scheduler/](https://simoouahbighalinoa.github.io/eco-transport-workload-scheduler/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥗
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦦 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
