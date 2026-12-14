@@ -1,0 +1,17 @@
+services:
+  app:
+    image: rust:1-bookworm
+    init: true
+    working_dir: /workspace
+    environment:
+      CARGO_TARGET_DIR: /tmp/cargo-target
+    volumes:
+      - .:/workspace:ro
+      - cargo-target:/tmp/cargo-target
+      - cargo-registry:/usr/local/cargo/registry
+      - cargo-git:/usr/local/cargo/git
+    command: ["cargo", "run"]
+volumes:
+  cargo-target:
+  cargo-registry:
+  cargo-git:
